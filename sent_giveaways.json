@@ -10,5 +10,17 @@
     },
     "last_seen": "2026-12-01T21:37:24.170600+00:00",
     "last_sent": "2026-12-01T21:37:24.170600+00:00"
+  },
+  "16885": {
+    "state": {
+      "title": "Escape Initiative - FREE but going paid-to-play",
+      "games": [
+        "Escape Initiative"
+      ],
+      "expiry": "2026-12-24T19:00:00+01:00",
+      "url": "https://store.steampowered.com/app/1282110/Escape_Initiative/"
+    },
+    "last_seen": "2026-12-09T02:08:22.198141+00:00",
+    "last_sent": "2026-12-09T02:08:22.198141+00:00"
   }
 }
