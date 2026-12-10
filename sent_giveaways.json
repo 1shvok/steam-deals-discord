@@ -22,5 +22,17 @@
     },
     "last_seen": "2026-12-09T02:08:22.198141+00:00",
     "last_sent": "2026-12-09T02:08:22.198141+00:00"
+  },
+  "16892": {
+    "state": {
+      "title": "Call of Juarez: Gunslinger - FREE on Steam",
+      "games": [
+        "Call of Juarez: Gunslinger"
+      ],
+      "expiry": "2026-12-11T19:00:00+01:00",
+      "url": "https://store.steampowered.com/app/204450/Call_of_Juarez_Gunslinger/"
+    },
+    "last_seen": "2026-12-10T06:01:40.380817+00:00",
+    "last_sent": "2026-12-10T06:01:40.380817+00:00"
   }
 }
