@@ -22,5 +22,17 @@
     },
     "last_seen": "2026-12-10T06:01:40.380817+00:00",
     "last_sent": "2026-12-10T06:01:40.380817+00:00"
+  },
+  "16984": {
+    "state": {
+      "title": "Vampire Party - FREE on Steam",
+      "games": [
+        "Vampire Party"
+      ],
+      "expiry": "2026-12-20T17:00:00+01:00",
+      "url": "https://store.steampowered.com/app/5711280/Vampire_Party/"
+    },
+    "last_seen": "2026-12-18T21:26:54.222746+00:00",
+    "last_sent": "2026-12-18T21:26:54.222746+00:00"
   }
 }
